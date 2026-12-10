@@ -1,0 +1,23 @@
+{
+  "name": "Daybook — expenses, habits, workouts & to-dos",
+  "short_name": "Daybook",
+  "description": "Local-first personal tracker for spending, habits, workouts and tasks. Works offline.",
+  "id": "./",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f6f8",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Add expense", "url": "./#/expenses?add=1" },
+    { "name": "Log workout", "url": "./#/workouts?add=1" },
+    { "name": "New task", "url": "./#/todos?add=1" }
+  ]
+}
